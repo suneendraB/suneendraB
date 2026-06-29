@@ -75,7 +75,7 @@ Alongside full-stack engineering, I'm expanding into Generative AI and intellige
 - Performance Analysis
 - Error Tracking
 
-**Artificial Intelligence**
+*Artificial Intelligence*
 **Exploring modern AI systems by integrating backend engineering with:**
 
 - Machine Learning Fundamentals
@@ -92,7 +92,7 @@ Alongside full-stack engineering, I'm expanding into Generative AI and intellige
 - Build intelligent software by combining backend engineering with modern AI technologies.
 
 
-**🌍 Beyond Engineering **
+**🌍 Beyond Engineering**
 
 Outside of software development, I enjoy continuously learning about:
 
@@ -101,8 +101,6 @@ Outside of software development, I enjoy continuously learning about:
 - Software Architecture
 - Distributed Systems
 - Entrepreneurship & Startups
-- Geopolitics & International Relations
-- Global Economics & Business Strategy
 - Reading technical blogs, research papers, books, podcasts, and long-form articles.
 
 ---
