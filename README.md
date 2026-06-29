@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="banner image.png" alt="Suneendra GitHub Banner" width="100%">
+</p>
+
+# Hi there 👋, I'm Suneendra
+
+### Full Stack Developer | Python | Django | React | Distributed Systems
+
 # Hi there 👋, I'm Suneendra
 
 ## Full Stack Developer | Python | Django | React | Distributed Systems
