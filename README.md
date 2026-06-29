@@ -11,100 +11,99 @@ Alongside full-stack engineering, I'm expanding into Generative AI and intellige
 
 **🚀 Engineering Focus**
 
-I enjoy building modern, scalable software systems and continuously expanding my expertise across the software engineering ecosystem.
+- I enjoy building modern, scalable software systems and continuously expanding my expertise across the software engineering ecosystem.
 
 **Backend Engineering**
 
-Python
-Django
-Django REST Framework (DRF)
-REST API Development
-Authentication & Authorization (JWT, RBAC)
-ORM & Database Design
-API Validation
-Caching Strategies
-Background Processing
-Microservices Fundamentals
-Clean Architecture
-System Design
+- Python
+- Django
+- Django REST Framework (DRF)
+- REST API Development
+- Authentication & Authorization (JWT, RBAC)
+- ORM & Database Design
+- API Validation
+- Caching Strategies
+- Background Processing
+- Microservices Fundamentals
+- Clean Architecture
+- System Design
 
 **Frontend Development**
 
-HTML5
-CSS3
-JavaScript (ES6+)
-React.js
-Responsive UI Development
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React.js
+- Responsive UI Development
 
 **Data Structures & Problem Solving**
 
-Data Structures & Algorithms
-Problem Solving
-Performance Optimization
-Time & Space Complexity Analysis
+- Data Structures & Algorithms
+- Problem Solving
+- Performance Optimization
+- Time & Space Complexity Analysis
 
 **Distributed Systems & Messaging**
 
-Redis
-Celery
-Redis Queue (RQ)
-RabbitMQ
-Apache Kafka
-Event-Driven Architecture
-Pub/Sub Messaging
-Asynchronous Processing
+- Redis
+- Celery
+- Redis Queue (RQ)
+- RabbitMQ
+- Apache Kafka
+- Event-Driven Architecture
+- Pub/Sub Messaging
+- Asynchronous Processing
 
 **DevOps & Cloud Engineering**
 
-Docker
-Kubernetes
-GitHub Actions
-CI/CD Pipelines
-Linux
-Nginx
-Gunicorn
-AWS
-Cloud Deployment
+- Docker
+- Kubernetes
+- GitHub Actions
+- CI/CD Pipelines
+- Linux
+- Nginx
+- Gunicorn
+- AWS
+- Cloud Deployment
 
 **Observability & Reliability**
 
-Logging
-Sentry
-Grafana
-Monitoring
-Performance Analysis
-Error Tracking
+- Logging
+- Sentry
+- Grafana
+- Monitoring
+- Performance Analysis
+- Error Tracking
 
-Artificial Intelligence
-
+**Artificial Intelligence**
 **Exploring modern AI systems by integrating backend engineering with:**
 
-Machine Learning Fundamentals
-Large Language Models (LLMs)
-Retrieval-Augmented Generation (RAG)
-AI Agents
-Vector Databases
-AI-powered Backend Applications
-Current Engineering Mission
-Build production-quality software that solves real-world problems.
-Design scalable, maintainable backend architectures.
-Develop full-stack applications with modern engineering practices.
-Apply DevOps, cloud, and distributed systems concepts to production-ready projects.
-Build intelligent software by combining backend engineering with modern AI technologies.
+- Machine Learning Fundamentals
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
+- Vector Databases
+- AI-powered Backend Applications
+- Current Engineering Mission
+- Build production-quality software that solves real-world problems.
+- Design scalable, maintainable backend architectures.
+- Develop full-stack applications with modern engineering practices.
+- Apply DevOps, cloud, and distributed systems concepts to production-ready projects.
+- Build intelligent software by combining backend engineering with modern AI technologies.
 
 
 **🌍 Beyond Engineering **
 
 Outside of software development, I enjoy continuously learning about:
 
-Emerging Technologies
-Artificial Intelligence
-Software Architecture
-Distributed Systems
-Entrepreneurship & Startups
-Geopolitics & International Relations
-Global Economics & Business Strategy
-Reading technical blogs, research papers, books, podcasts, and long-form articles.
+- Emerging Technologies
+- Artificial Intelligence
+- Software Architecture
+- Distributed Systems
+- Entrepreneurship & Startups
+- Geopolitics & International Relations
+- Global Economics & Business Strategy
+- Reading technical blogs, research papers, books, podcasts, and long-form articles.
 
 ---
 
