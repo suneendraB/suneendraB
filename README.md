@@ -4,11 +4,7 @@
 
 # Hi there 👋, I'm Suneendra
 
-### Full Stack Developer | Python | Django | React | Distributed Systems
-
-# Hi there 👋, I'm Suneendra
-
-## Full Stack Developer | Python | Django | React | Distributed Systems
+### Full Stack Developer | Python | Django | React | 
 
 I enjoy building scalable full-stack applications with modern backend architectures, REST APIs, and cloud-native technologies.
 
