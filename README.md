@@ -79,7 +79,7 @@ Alongside full-stack engineering, I'm expanding into Generative AI and intellige
 - Performance Analysis
 - Error Tracking
 
-*Artificial Intelligence*
+**Artificial Intelligence**
 **Exploring modern AI systems by integrating backend engineering with:**
 
 - Machine Learning Fundamentals
@@ -106,39 +106,6 @@ Outside of software development, I enjoy continuously learning about:
 - Distributed Systems
 - Entrepreneurship & Startups
 - Reading technical blogs, research papers, books, podcasts, and long-form articles.
-
----
-
-# 📂 Featured Projects
-
-## 🏥 Insurance Enrollment Platform
-
-Production-style backend application built using Django & Django REST Framework.
-
-Highlights
-
-- REST APIs
-- JWT Authentication
-- RBAC
-- MySQL
-- Background Jobs
-- API Validation
-- Clean Architecture
-
----
-
-## 🛒 GreatKart E-Commerce Backend
-
-Backend implementation for an e-commerce platform.
-
-Features
-
-- Authentication
-- Product Management
-- Categories
-- Orders
-- Shopping Cart
-- Database Design
 
 ---
 
